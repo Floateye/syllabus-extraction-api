@@ -12,7 +12,7 @@ from PyPDF2 import PdfReader
 
 client = OpenAI(
     base_url="https://openrouter.ai/api/v1",
-    api_key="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")
+    api_key="or-sk-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",)
 
 
 def get_response(prompt): # defining the prompt for the model and to extract the required information in the required format
